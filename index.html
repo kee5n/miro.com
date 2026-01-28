@@ -8,23 +8,25 @@
     <title>Miro.com</title>
 </head>
 <body>
-    <header class="flex flex-row w-full h-[90px]">
-        <a href="index.html" class="flex items-center">Miro</a>
+    <header class="flex flex-row justify-between w-[90%] ml-[5%] h-[120px]">
+        
         <ul class="list-none flex gap-6 flex-row items-center">
+            <li><a href="index.html" class="flex items-center"><img src="img/logo.png" alt=""></a></li>
             <li><a href="leht.html">Product</a></li>
             <li><a href="#">Solutions</a></li>
             <li><a href="#">Resources</a></li>
             <li><a href="#">Enterprise</a></li>
             <li><a href="#">Pricing</a></li>
         </ul>
-        <div class="flex items-center ">
+        <div class="flex items-center text-[16px]">
             <ul class="list-none flex gap-6 flex-row items-center">
-                <li><a href="#">en</a></li>
+                <li class="flex flex-row items-center gap-1"><img src="img/glob.png" alt="" class="h-[18px]"><a href="#" class="flex flex-row">en</a></li>
                 <li><a href="#">Contact Sales</a></li>
                 <li><a href="#">Login</a></li>
+                <button class="h-[48px] w-[170px] rounded-[24px] bg-[#4262FF] text-[#ffffff]">Sign up free →</button>
             </ul>
         </div>
-        <button class="bg-[#]">Sign up free →</button>
+        
     </header>
 
     <section class="flex justify-around py-6">
@@ -144,10 +146,47 @@
                 <div class="flex flex-col mr-8">
                     <p class="mb-6">Brainstorming</p>
                     <p class="w- text-[#000000] text-opacity-60 mb-6">Unleash creattive ideas and build on them with the help of sticky notes, images, mind maas, videos, drawing capabilities - the lidst goes on.</p>
-                    <a href="" class="text-[#4262FF]">Learn More →</a>
+                    <a href="#" class="text-[#4262FF]">Learn More →</a>
                 </div>
 
              <img src="img/Brainstormwithoutshadow.jpg.png" alt="">
+
+            </div>
+        </div>
+    </section>
+
+    <section class="flex justify-center mt-20 mb-[16vh]">
+        <div class="flex flex-col w-[60%]">
+            <h4 class="text-[48px] font-bold">Built for all kinds of teams</h4>
+            <div class="flex flex-row gap-3 mb-[6vh]">
+                <button class="h-[48px] border rounded-[24px] px-3">UX & Design</button>
+                <button class="h-[48px] border rounded-[24px] px-3">Marketing</button>
+                <button class="h-[48px] border rounded-[24px] px-3">Product Management</button>
+                <button class="h-[48px] border rounded-[24px] px-3">Engineering</button>
+                <button class="h-[48px] border rounded-[24px] px-3">Consultants</button>
+                <button class="h-[48px] border rounded-[24px] px-3">Agile Coaches</button>
+                <button class="h-[48px] border rounded-[24px] px-3">Sales</button>
+            </div>
+
+            <div class="flex flex-row">
+                <div>
+                    <div class="flex flex-col mt-8 mr-8">
+                        <p class="w- text-[#000000] text-opacity-60 mb-6">Build low-fi wireframes</p>
+                        <p class="w- text-[#000000] text-opacity-60 mb-6">Involve stakeholders in the design process</p>
+                        <p class="w- text-[#000000] text-opacity-60 mb-6">Run engaging design workshops</p>
+                        <a href="#" class="text-[#4262FF] mb-[10vh] mt-[2vh]">Learn more →</a>
+                    </div>
+
+                    <div>
+                        <p class="w- text-[#000000] text-opacity-60 mb-6">Integrate your favorite tools</p>
+                        <div>
+                            <img src="img/logosdesign.svg.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+
+                 <img src="img/uxdesignwithoutshadow.jpg.png" alt="">
 
             </div>
         </div>
@@ -257,8 +296,8 @@
         </div>
     </section>
 
-    <footer class="flex bg-[#050038] mt-[12vh] text-[#ffffff]">
-        <div class="flex flex-row justify-between w-[90%] mt-8 ml-8">
+    <footer class="flex flex-col bg-[#050038] mt-[12vh] text-[#ffffff] items-center">
+        <div class="flex flex-row justify-between w-[90%] mt-8 ml-8 mb-[8vh]">
             <div>
                 <h6 class="text-[18px] font-bold py-3">Product</h6>
                 <p class="text-[18px]">Online whiteboard</p>
@@ -318,6 +357,28 @@
                 <p>Startups</p>
                 <p>NPOs</p>
                 <a href="#" class="underline">Contact sales →</a>
+            </div>
+        </div>
+
+        <div class="w-[90%] h-px bg-gray-300"></div>
+
+        <div class="flex flex-row justify-between w-[90%] mt-[8vh] mb-[8vh]">
+            <div class="flex flex-row gap-8">
+            <a href=""><img src="img/twe.png" alt=""></a>
+            <a href=""><img src="img/face.png" alt=""></a>
+            <a href=""><img src="img/in.png" alt=""></a>
+            <a href=""><img src="img/instagram.png" alt=""></a>
+            <a href=""><img src="img/youtube.png" alt=""></a>
+            <a class="flex flex-row" href=""><img class="h-[24px]" src="img/wglobe.png" alt="">EN</a>
+            <p>© 2022 Miro</p>
+            <p>Terms of Service</p>
+            <p>Privacy Policy</p>
+            <p>Manage Cookies</p>
+            </div>
+
+            <div class="flex flex-row gap-6">
+                <a href=""><img src="img/app.png" alt=""></a>
+                <a href=""><img src="img/play.png" alt=""></a>
             </div>
         </div>
     </footer>
